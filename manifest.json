@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Text-to-Binary Chrome Extension",
+  "version": "1.0.0",
+  "description": "A Chrome extension for converting text to binary and binary back to text.",
+  "action": {
+    "default_popup": "src/translate.html"
+  },
+  "permissions": [
+    "clipboardWrite"
+  ]
+}
