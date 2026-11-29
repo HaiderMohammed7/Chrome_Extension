@@ -13,28 +13,37 @@ Text-to-Binary Chrome Extension is a small browser extension project created as 
 - Copy the output to the clipboard.
 - Lightweight popup interface built with HTML, CSS, and JavaScript.
 
-## Source Files
+## Project Structure
 
-| File | Description |
-| --- | --- |
-| `translate.html` | Popup interface and controls. |
-| `translate.css` | Popup styling. |
-| `translate.js` | Text/binary conversion and clipboard interaction. |
-| `background.js` | Placeholder for background processes; no background behavior is currently implemented. |
+```text
+Chrome_Extension/
+├── manifest.json
+├── README.md
+└── src/
+    ├── background.js
+    ├── translate.css
+    ├── translate.html
+    └── translate.js
+```
 
 ## How It Works
 
 The popup accepts text or binary input. Use **Translate to Binary** to convert text into binary, or **Decode Binary** to convert binary input back into text. The **Copy Output** button copies the displayed result.
 
-## Project Structure
+## Installation (Developer Mode)
 
-The source files are currently kept together in the `Chrome extension/` directory. The repository is being reorganized, so this structure may change during cleanup.
+1. Download or clone this repository.
+2. Open `chrome://extensions` in Google Chrome.
+3. Enable **Developer mode**.
+4. Select **Load unpacked**.
+5. Choose the repository folder containing `manifest.json`.
 
 ## Project Status
 
-This repository preserves the source files that were uploaded for the original student project. The current repository snapshot does not include a `manifest.json` file, so the extension's installable package is incomplete at this time. Installation instructions will be added after the manifest and required extension metadata are restored or verified.
+The original uploaded repository did not contain a `manifest.json`. A minimal Manifest V3 file has now been added so Chrome can recognize the extension and load `src/translate.html) as its popup.
+
+The manifest was reconstructed from the files currently available in this repository; it is not the recovered original manifest. The existing source files have been preserved without code changes as part of this cleanup.
 
 ## Original Project
 
 Created as a CS50 Week 10 final project.
-
